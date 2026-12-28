@@ -1,0 +1,126 @@
+{
+  "seed": 42,
+  "img_size": [
+    224,
+    224
+  ],
+  "crops": [
+    "blackgram",
+    "chickpea",
+    "mungbean"
+  ],
+  "pigeonpea_status": "held out for Phase 3 extension (55 conflicting duplicate groups found in raw folder)",
+  "num_classes": 13,
+  "total_clean_images": 2872,
+  "ood_unlabeled_saved": 249,
+  "dropped": {
+    "corrupt": 0,
+    "tiny": 0,
+    "exact_duplicates": 42,
+    "conflicting_label_duplicates": 0
+  },
+  "splits_total": {
+    "train": 2010,
+    "val": 431,
+    "test": 431
+  },
+  "per_class": {
+    "blackgram__anthracnose": {
+      "train": 161,
+      "val": 34,
+      "test": 35,
+      "total": 230,
+      "train_class_weight": 0.9603
+    },
+    "blackgram__healthy": {
+      "train": 155,
+      "val": 33,
+      "test": 33,
+      "total": 221,
+      "train_class_weight": 0.9975
+    },
+    "blackgram__leaf_crinkle": {
+      "train": 106,
+      "val": 23,
+      "test": 23,
+      "total": 152,
+      "train_class_weight": 1.4586
+    },
+    "blackgram__powdery_mildew": {
+      "train": 126,
+      "val": 27,
+      "test": 27,
+      "total": 180,
+      "train_class_weight": 1.2271
+    },
+    "blackgram__yellow_mosaic": {
+      "train": 157,
+      "val": 34,
+      "test": 33,
+      "total": 224,
+      "train_class_weight": 0.9848
+    },
+    "chickpea__diseased": {
+      "train": 349,
+      "val": 75,
+      "test": 75,
+      "total": 499,
+      "train_class_weight": 0.443
+    },
+    "chickpea__healthy": {
+      "train": 127,
+      "val": 28,
+      "test": 27,
+      "total": 182,
+      "train_class_weight": 1.2174
+    },
+    "mungbean__cercospora_leaf_spot": {
+      "train": 195,
+      "val": 42,
+      "test": 42,
+      "total": 279,
+      "train_class_weight": 0.7929
+    },
+    "mungbean__halo_blight": {
+      "train": 155,
+      "val": 33,
+      "test": 34,
+      "total": 222,
+      "train_class_weight": 0.9975
+    },
+    "mungbean__healthy": {
+      "train": 145,
+      "val": 31,
+      "test": 31,
+      "total": 207,
+      "train_class_weight": 1.0663
+    },
+    "mungbean__powdery_mildew": {
+      "train": 146,
+      "val": 31,
+      "test": 31,
+      "total": 208,
+      "train_class_weight": 1.059
+    },
+    "mungbean__tan_spot": {
+      "train": 116,
+      "val": 24,
+      "test": 25,
+      "total": 165,
+      "train_class_weight": 1.3329
+    },
+    "mungbean__tobacco_streak_virus": {
+      "train": 72,
+      "val": 16,
+      "test": 15,
+      "total": 103,
+      "train_class_weight": 2.1474
+    }
+  },
+  "blur_percentiles": {
+    "min": 31.02,
+    "p5": 145.12,
+    "median": 684.93,
+    "p95": 3086.76
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "blackgram__anthracnose": {
+    "precision": 0.8947368421052632,
+    "recall": 0.9714285714285714,
+    "f1-score": 0.9315068493150684,
+    "support": 35.0
+  },
+  "blackgram__healthy": {
+    "precision": 0.9428571428571428,
+    "recall": 1.0,
+    "f1-score": 0.9705882352941176,
+    "support": 33.0
+  },
+  "blackgram__leaf_crinkle": {
+    "precision": 1.0,
+    "recall": 0.9565217391304348,
+    "f1-score": 0.9777777777777777,
+    "support": 23.0
+  },
+  "blackgram__powdery_mildew": {
+    "precision": 0.9,
+    "recall": 1.0,
+    "f1-score": 0.9473684210526315,
+    "support": 27.0
+  },
+  "blackgram__yellow_mosaic": {
+    "precision": 0.9696969696969697,
+    "recall": 0.9696969696969697,
+    "f1-score": 0.9696969696969697,
+    "support": 33.0
+  },
+  "chickpea__diseased": {
+    "precision": 1.0,
+    "recall": 0.9866666666666667,
+    "f1-score": 0.9932885906040269,
+    "support": 75.0
+  },
+  "chickpea__healthy": {
+    "precision": 0.9642857142857143,
+    "recall": 1.0,
+    "f1-score": 0.9818181818181818,
+    "support": 27.0
+  },
+  "mungbean__cercospora_leaf_spot": {
+    "precision": 0.813953488372093,
+    "recall": 0.8333333333333334,
+    "f1-score": 0.8235294117647058,
+    "support": 42.0
+  },
+  "mungbean__halo_blight": {
+    "precision": 0.9166666666666666,
+    "recall": 0.6470588235294118,
+    "f1-score": 0.7586206896551724,
+    "support": 34.0
+  },
+  "mungbean__healthy": {
+    "precision": 0.9333333333333333,
+    "recall": 0.9032258064516129,
+    "f1-score": 0.9180327868852459,
+    "support": 31.0
+  },
+  "mungbean__powdery_mildew": {
+    "precision": 0.9032258064516129,
+    "recall": 0.9032258064516129,
+    "f1-score": 0.9032258064516129,
+    "support": 31.0
+  },
+  "mungbean__tan_spot": {
+    "precision": 0.7777777777777778,
+    "recall": 0.84,
+    "f1-score": 0.8076923076923077,
+    "support": 25.0
+  },
+  "mungbean__tobacco_streak_virus": {
+    "precision": 0.9375,
+    "recall": 1.0,
+    "f1-score": 0.967741935483871,
+    "support": 15.0
+  },
+  "accuracy": 0.9234338747099768,
+  "macro avg": {
+    "precision": 0.919541057042044,
+    "recall": 0.9239352089760471,
+    "f1-score": 0.9192990741147452,
+    "support": 431.0
+  },
+  "weighted avg": {
+    "precision": 0.9247303490249573,
+    "recall": 0.9234338747099768,
+    "f1-score": 0.9217042107026403,
+    "support": 431.0
+  }
+}

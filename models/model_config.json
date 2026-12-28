@@ -1,0 +1,18 @@
+{
+  "model_file": "best_model.keras",
+  "model_name": "MobileNetV2 (Transfer Learning)",
+  "norm_mode": "mobilenet_v2",
+  "img_size": [
+    224,
+    224
+  ],
+  "confidence_threshold": 0.8,
+  "blur_threshold": 35.0,
+  "val_loss": 0.2523,
+  "val_accuracy": 0.9258,
+  "val_macro_f1": 0.9217,
+  "test_accuracy": 0.9234,
+  "test_macro_f1": 0.9193,
+  "ood_centroids_file": "ood_centroids.npz",
+  "ood_sim_threshold": 0.63
+}

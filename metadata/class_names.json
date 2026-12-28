@@ -1,0 +1,15 @@
+[
+  "blackgram__anthracnose",
+  "blackgram__healthy",
+  "blackgram__leaf_crinkle",
+  "blackgram__powdery_mildew",
+  "blackgram__yellow_mosaic",
+  "chickpea__diseased",
+  "chickpea__healthy",
+  "mungbean__cercospora_leaf_spot",
+  "mungbean__halo_blight",
+  "mungbean__healthy",
+  "mungbean__powdery_mildew",
+  "mungbean__tan_spot",
+  "mungbean__tobacco_streak_virus"
+]

@@ -1,0 +1,93 @@
+{
+  "blackgram__anthracnose": {
+    "display_name": "Blackgram — Anthracnose",
+    "crop": "Blackgram (Urdbean)",
+    "condition": "Anthracnose (fungal)",
+    "symptoms": "Dark brown to black sunken spots or circular lesions on leaves, stems and pods, often with reddish-brown margins and yellowing around older lesions.",
+    "next_step": "Inspect neighboring plants for spread, remove heavily affected foliage where practical, and consult a local agricultural extension specialist for confirmation."
+  },
+  "blackgram__healthy": {
+    "display_name": "Blackgram — Healthy Leaf",
+    "crop": "Blackgram (Urdbean)",
+    "condition": "No visible disease symptoms",
+    "symptoms": "Uniform green leaf blade without mosaic mottling, powdery coating, necrotic spots or curling.",
+    "next_step": "Continue routine field scouting across vegetative, flowering and pod-development stages."
+  },
+  "blackgram__leaf_crinkle": {
+    "display_name": "Blackgram — Leaf Crinkle",
+    "crop": "Blackgram (Urdbean)",
+    "condition": "Leaf Crinkle (viral)",
+    "symptoms": "Enlarged, crinkled, puckered or rugose leaves with distorted margins and shortened petioles; plants may appear stunted.",
+    "next_step": "Monitor nearby plants for similar leaf distortion and consult an agricultural specialist before taking management action."
+  },
+  "blackgram__powdery_mildew": {
+    "display_name": "Blackgram — Powdery Mildew",
+    "crop": "Blackgram (Urdbean)",
+    "condition": "Powdery Mildew (fungal)",
+    "symptoms": "White to grayish powdery fungal patches appearing mainly on the upper leaf surface; leaves may later turn yellow and dry prematurely.",
+    "next_step": "Check airflow and humidity conditions in the crop canopy and seek expert confirmation for stage-appropriate management."
+  },
+  "blackgram__yellow_mosaic": {
+    "display_name": "Blackgram — Yellow Mosaic",
+    "crop": "Blackgram (Urdbean)",
+    "condition": "Yellow Mosaic Disease (viral)",
+    "symptoms": "Irregular bright yellow and green mosaic patches scattered across leaves; severe infections can turn entire leaves yellow and reduce pod set.",
+    "next_step": "Check for insect vectors (such as whiteflies) and consult an agricultural officer to confirm the infection and plan sanitation."
+  },
+  "chickpea__diseased": {
+    "display_name": "Chickpea — Diseased / Stressed Canopy",
+    "crop": "Chickpea (Gram)",
+    "condition": "Visible foliar disease / stress (severity grades merged)",
+    "symptoms": "Yellowing, bronzing, drying or wilting of leaflets across the chickpea canopy compared to healthy green foliage.",
+    "next_step": "Because root- and vascular-level chickpea diseases can produce similar yellowing/wilting symptoms, consult an agricultural specialist for field/lab confirmation."
+  },
+  "chickpea__healthy": {
+    "display_name": "Chickpea — Healthy Canopy",
+    "crop": "Chickpea (Gram)",
+    "condition": "No visible disease symptoms",
+    "symptoms": "Even green foliage without widespread yellowing, browning, drooping or necrotic patches.",
+    "next_step": "Continue periodic scouting, especially during flowering and pod development."
+  },
+  "mungbean__cercospora_leaf_spot": {
+    "display_name": "Mungbean — Cercospora Leaf Spot",
+    "crop": "Mungbean (Green Gram)",
+    "condition": "Cercospora Leaf Spot (fungal)",
+    "symptoms": "Small circular to irregular tan or gray-centered spots surrounded by dark brown or reddish margins; severe cases cause yellowing and leaf drop.",
+    "next_step": "Observe whether spots are spreading upward from lower leaves and consult a local agricultural specialist for confirmation."
+  },
+  "mungbean__halo_blight": {
+    "display_name": "Mungbean — Halo Blight",
+    "crop": "Mungbean (Green Gram)",
+    "condition": "Halo Blight (bacterial)",
+    "symptoms": "Small water-soaked or brown leaf spots often surrounded by a distinct pale yellow-green halo.",
+    "next_step": "Avoid working in wet foliage to reduce spread and confirm with an agricultural extension specialist."
+  },
+  "mungbean__healthy": {
+    "display_name": "Mungbean — Healthy Leaf",
+    "crop": "Mungbean (Green Gram)",
+    "condition": "No visible disease symptoms",
+    "symptoms": "Clean green trifoliate leaves without spots, halos, powdery film or viral streaking.",
+    "next_step": "Continue regular visual scouting throughout the growing season."
+  },
+  "mungbean__powdery_mildew": {
+    "display_name": "Mungbean — Powdery Mildew",
+    "crop": "Mungbean (Green Gram)",
+    "condition": "Powdery Mildew (fungal)",
+    "symptoms": "White powdery dust-like fungal growth spreading across leaf surfaces, petioles and sometimes pods.",
+    "next_step": "Check canopy density and humidity, and consult an agricultural specialist for confirmed guidance."
+  },
+  "mungbean__tan_spot": {
+    "display_name": "Mungbean — Tan Spot",
+    "crop": "Mungbean (Green Gram)",
+    "condition": "Tan Spot (bacterial / foliar lesion)",
+    "symptoms": "Tan to light-brown irregular papery lesions along leaf margins or interiors, sometimes with yellow borders.",
+    "next_step": "Inspect affected leaf margins across the plot and confirm the causal agent with an agricultural expert."
+  },
+  "mungbean__tobacco_streak_virus": {
+    "display_name": "Mungbean — Tobacco Streak Virus",
+    "crop": "Mungbean (Green Gram)",
+    "condition": "Tobacco Streak Virus (viral)",
+    "symptoms": "Necrotic streaks or spots along veins and leaf blades, distortion or curling of young leaves, and browning of growing tips.",
+    "next_step": "Check for thrips activity and nearby weed hosts, and seek confirmation from an agricultural specialist."
+  }
+}

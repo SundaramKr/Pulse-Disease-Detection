@@ -1,0 +1,4 @@
+Model,Val Loss,Val Acc,Val Macro-F1,Test Loss,Test Acc,Test Macro-F1
+Baseline CNN,1.111,0.6311,0.5758,1.186,0.5847,0.5215
+MobileNetV2 (Transfer Learning)  ★ WINNER,0.2523,0.9258,0.9217,0.2224,0.9234,0.9193
+EfficientNetV2B0 (Transfer Learning),0.2666,0.9026,0.8975,0.2532,0.9118,0.9082
