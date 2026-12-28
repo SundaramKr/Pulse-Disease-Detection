@@ -1,0 +1,26 @@
+# Raw & intermediate datasets (keep repo lightweight for GitHub / Streamlit Cloud)
+Datasets/
+data/
+pulse_splits_colab.zip
+pulse_model_bundle/
+
+# Unused training checkpoints (keep only models/best_model.keras ~21 MB)
+models/baseline_cnn.keras
+models/efficientnetv2b0_best.keras
+models/mobilenetv2_best.keras
+
+# Python & environment
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
