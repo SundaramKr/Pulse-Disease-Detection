@@ -158,15 +158,6 @@ def main() -> None:
             step=5.0,
         )
 
-        st.divider()
-        st.markdown(
-            "**Out of scope (Slide 9):**\n"
-            "- Lab confirmation of pathogens\n"
-            "- Chemical dosages or pesticide prescriptions\n"
-            "- Diseases outside the trained classes\n"
-            "- Field-scale surveillance / mapping"
-        )
-
     # Main input section
     col_input, col_output = st.columns([1, 1.15], gap="large")
 
